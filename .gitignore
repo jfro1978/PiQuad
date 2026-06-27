@@ -1,0 +1,20 @@
+# Build directory
+build/
+
+# VS Code generated files
+.vscode/ipch/
+.vscode/*.db
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Pico build outputs
+*.elf
+*.uf2
+*.bin
+*.hex
+*.map
+*.dis
